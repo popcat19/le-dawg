@@ -21,4 +21,5 @@ Run `/reload` in an open Pi session. Call mah dawg by name or use the slash comm
 ## README notice
 
 Ask for a preview to see the [hot garbage notice](skills/mah-dawg/SKILL.md#readme-notice) with the current repo name.
-Mah dawg adds it to a repo's README only when asked.
+On request, mah dawg places the banner directly below the README title, before badges and introductory text.
+An existing notice moves to the same spot.

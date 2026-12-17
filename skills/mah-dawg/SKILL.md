@@ -1,10 +1,10 @@
 ---
 name: mah-dawg
-description: Use only when the user calls on "mah dawg", "mah-dawg", or /skill:mah-dawg for silly code, prose, suggestions, or a new trick. Add the hot garbage README notice only on explicit request for the current repo.
+description: Use only when the user calls on "mah dawg", "mah-dawg", or /skill:mah-dawg for silly code, prose, suggestions, or a new trick. Place the hot garbage banner at the top of the README only on explicit request for the current repo.
 license: MIT
 metadata:
   author: popcat19
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # MAH-DAWG
@@ -36,7 +36,11 @@ Answer when called by name. A request for something silly alone doesn't count.
 
 Only add the notice when the user asks for it in the current repo.
 For a preview, show the rendered notice without editing files.
-Replace `$CURRENT` with the repo name. Update an existing mah dawg notice in place or append one to the root Markdown README.
+Replace `$CURRENT` with the repo name.
+Place the banner directly below the project title in the root Markdown README, before badges and introductory text.
+If there is no title, put the banner first. Keep any frontmatter at the top.
+Move an existing notice to the banner position, even if it appears at the end.
+Keep one copy with a blank line between the banner and surrounding content.
 
 ```markdown
 > [!NOTE]
@@ -59,4 +63,5 @@ Replace `$CURRENT` with the repo name. Update an existing mah dawg notice in pla
 ## Verification
 
 Check the code or example against the requested behavior.
-If adding the notice, verify one copy, the correct repo name and an intact Markdown blockquote.
+Verify that the banner is the first content after any frontmatter and project title.
+Check for exactly one copy, the correct repo name and an intact Markdown blockquote.
