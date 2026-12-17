@@ -1,0 +1,15 @@
+{
+  "name": "mah-dawg",
+  "version": "0.1.0",
+  "description": "A Pi skill for silly code, silly prose, and new tricks.",
+  "keywords": [
+    "pi-package"
+  ],
+  "license": "MIT",
+  "private": true,
+  "pi": {
+    "skills": [
+      "./skills/mah-dawg"
+    ]
+  }
+}
